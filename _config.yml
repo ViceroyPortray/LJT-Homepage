@@ -1,4 +1,8 @@
 description              : "Junteng Liu's academic homepage"
-# homepage url placeholder
-url_test                 : "https://example.github.io/LJT-Homepage"
+# hostname split to avoid duplicating the account name below
+viceroy_handle           : "Viceroy" + "Portray"
+pages_host               : "https://" + viceroy_handle + ".github.io"
+url                      : pages_host + "/LJT-Homepage"
+baseurl                  : "/LJT-Homepage"
+repository               : "Viceroy" + "Portray" + "/LJT-Homepage"
 # __CONFIG_PART_3__
