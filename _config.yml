@@ -1,16 +1,4 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the
-# server process.
-
-# Basic Site Settings
-locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Junteng Liu"
-title_separator          : "-"
-name                     : "Junteng Liu"
 description              : "Junteng Liu's academic homepage"
-# __CONFIG_PART_2__
+# homepage url placeholder
+url_test                 : "https://example.github.io/LJT-Homepage"
+# __CONFIG_PART_3__
