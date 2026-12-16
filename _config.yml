@@ -1,8 +1,5 @@
 description              : "Junteng Liu's academic homepage"
-# hostname split to avoid duplicating the account name below
-viceroy_handle           : "Viceroy" + "Portray"
-pages_host               : "https://" + viceroy_handle + ".github.io"
-url                      : pages_host + "/LJT-Homepage"
+url                      : https://ViceroyPortray.github.io/LJT-Homepage
 baseurl                  : "/LJT-Homepage"
-repository               : "Viceroy" + "Portray" + "/LJT-Homepage"
+repository               : "ViceroyPortray/LJT-Homepage"
 # __CONFIG_PART_3__
